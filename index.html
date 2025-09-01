@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Hub</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+
+    <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl p-6 sm:p-10 text-center">
+        <!-- Event Header -->
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-indigo-800 tracking-tight mb-2">
+            Wellness Hub
+        </h1>
+        <p class="text-base sm:text-lg text-gray-600 mb-8">
+            Explore different health topics, answer a thought-provoking question, and collaborate with your peers.
+        </p>
+       
+        <!-- Grid for categories -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+           
+            <!-- Category Card: Mental Health -->
+            <div class="bg-indigo-50 p-6 rounded-2xl shadow-sm border-2 border-indigo-200 flex flex-col items-center transition-transform hover:scale-105 duration-200">
+                <div class="text-4xl mb-4">🧠</div>
+                <h2 class="text-2xl font-bold text-indigo-700 mb-2">Mental Health</h2>
+                <p class="text-sm text-gray-600 mb-6">
+                    Understand the importance of stress management and emotional well-being.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+                    <!-- Form Link -->
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSftPgJZB1y4iuY6Q-ZfvbYe4enUIxw5BoJgA26nTWJOb2Kyqw/viewform?usp=header" target="_blank" class="w-full">
+                        <button class="w-full py-3 px-4 bg-indigo-600 text-white rounded-full text-sm font-semibold shadow-md hover:bg-indigo-700 transition duration-300">
+                            Reflect & Respond
+                        </button>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- Category Card: Physical Fitness -->
+            <div class="bg-green-50 p-6 rounded-2xl shadow-sm border-2 border-green-200 flex flex-col items-center transition-transform hover:scale-105 duration-200">
+                <div class="text-4xl mb-4">💪</div>
+                <h2 class="text-2xl font-bold text-green-700 mb-2">Physical Fitness</h2>
+                <p class="text-sm text-gray-600 mb-6">
+                    Share tips and experiences on staying active and building healthy habits.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+                    <!-- Form Link -->
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZdgM_DX23RO93x67C_uphR6x4hxE3xB6LIrD-Nhweu_O3ww/viewform?usp=header" target="_blank" class="w-full">
+                        <button class="w-full py-3 px-4 bg-green-600 text-white rounded-full text-sm font-semibold shadow-md hover:bg-green-700 transition duration-300">
+                            Reflect & Respond
+                        </button>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- Category Card: Nutrition -->
+            <div class="bg-orange-50 p-6 rounded-2xl shadow-sm border-2 border-orange-200 flex flex-col items-center transition-transform hover:scale-105 duration-200">
+                <div class="text-4xl mb-4">🍎</div>
+                <h2 class="text-2xl font-bold text-orange-700 mb-2">Nutrition</h2>
+                <p class="text-sm text-gray-600 mb-6">
+                    Discuss balanced eating and the relationship between food and mood.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+                    <!-- Form Link -->
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSenRmwM8k55igJ33EE5aeJAwx5Sx1s7rjYZVZj7Sg9HoSZlIQ/viewform?usp=header" target="_blank" class="w-full">
+                        <button class="w-full py-3 px-4 bg-orange-600 text-white rounded-full text-sm font-semibold shadow-md hover:bg-orange-700 transition duration-300">
+                            Reflect & Respond
+                        </button>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- Category Card: Sleep Hygiene -->
+            <div class="bg-blue-50 p-6 rounded-2xl shadow-sm border-2 border-blue-200 flex flex-col items-center transition-transform hover:scale-105 duration-200">
+                <div class="text-4xl mb-4">😴</div>
+                <h2 class="text-2xl font-bold text-blue-700 mb-2">Sleep Hygiene</h2>
+                <p class="text-sm text-gray-600 mb-6">
+                    Learn about habits and practices that promote quality, restorative sleep.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full justify-center">
+                    <!-- Form Link -->
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSekUt-wAnONQPlMXf3KG8zDxsmZD5LSMrAg_hCnX6pngTsDSw/viewform?usp=header" target="_blank" class="w-full">
+                        <button class="w-full py-3 px-4 bg-blue-600 text-white rounded-full text-sm font-semibold shadow-md hover:bg-blue-700 transition duration-300">
+                            Reflect & Respond
+                        </button>
+                    </a>
+                </div>
+            </div>
+           
+        </div>
+       
+        <!-- Single Peer Discussion Button -->
+        <div class="mt-8 pt-6 border-t-2 border-gray-200">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Peer Discussion</h2>
+            <p class="text-gray-600 mb-6">Join the conversation and discuss all wellness topics with your peers on our shared Padlet.</p>
+            <a href="https://padlet.com/amt303/wellness-hub-discussion-zone-3i7nw60nybivssgj" target="_blank" class="inline-block w-full sm:w-auto">
+                <button class="w-full sm:w-64 py-3 px-6 bg-white border-2 border-indigo-400 text-indigo-600 rounded-full text-base font-semibold shadow-lg hover:bg-gray-100 transition duration-300">
+                    Discuss with Peers
+                </button>
+            </a>
+        </div>
+    </div>
+
+
+</body>
+</html>
